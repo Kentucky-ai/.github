@@ -11,6 +11,10 @@ We build, fine-tune, and deploy AI systems for real industrial work: constructio
 - **Applied research** — natural-experiment studies and practitioner-grade publications at the intersection of AI and the built environment
 - **Local & private inference** — models that run where the data lives
 
+## Partners
+
+We work in partnership with **Potente AI**, an independent applied-AI research lab — joint work on estimating intelligence and construction-data systems.
+
 ## Where to find us
 
 - 🌐 [kentucky-ai.com](https://kentucky-ai.com) — research, publications, and engagement pathways
